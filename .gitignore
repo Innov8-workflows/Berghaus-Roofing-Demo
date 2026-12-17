@@ -8,4 +8,6 @@
 !index.html
 !media/
 !media/*.mp4
-!og-berghaus-home.jpg
+!og-berghaus-home-2.jpg
+!_site/
+!_site/**
